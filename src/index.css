@@ -1,0 +1,46 @@
+body {
+    font-family: 'Ariel', sans-serif;
+    background: linear-gradient(135deg, #FFEEEE 0%, #FFE0F0 100%);
+    min-height: 100vh;
+    padding: 2rem 0;
+}
+
+.container {
+    max-width: 1200px;
+}
+
+.card {
+    border: 3px solid #FFC0CB;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(255, 192, 203, 0.5);
+    transition: transform 0.3s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-header, .btn-primary {
+    background-color: #FF69B4 !important;
+    border-color: #FF69B4 !important;
+    color: white !important;
+}
+
+.btn-primary:hover {
+    background-color: #E058A0 !important;
+    border-color: #E058A0 !important;
+}
+
+.btn-outline-primary {
+    color: #FF69B4 !important;
+    border-color: #FF69B4 !important;
+}
+
+.btn-outline-primary:hover {
+    background-color: #FF69B4 !important;
+    color: white !important;
+}
+
+.text-pink {
+    color: #FF69B4;
+}
